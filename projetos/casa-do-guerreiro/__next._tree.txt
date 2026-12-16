@@ -9,7 +9,7 @@
 :HL["/_next/static/media/dd018b41519c2d93-s.p.2g-0we2o5_ngd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/projetos/casa-do-guerreiro-1.webp","image",{"imageSrcSet":"/img/projetos/casa-do-guerreiro-1-640w.webp 640w, /img/projetos/casa-do-guerreiro-1-960w.webp 960w, /img/projetos/casa-do-guerreiro-1.webp 1920w","imageSizes":"100vw"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
-3:[["children",{"s":{"n":"slug","t":"d","k":"casa-do-guerreiro","s":[]},"h":65632,"c":"$Q4"}]]
-2:[["children",{"s":"projetos","h":131136,"c":"$Q3"}]]
-1:[["children",{"s":"(pt)","h":131120,"c":"$Q2"}]]
-0:{"b":"7fa784c9773a664a898e581cd7a69317a909b839","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+3:[["children",{"s":{"n":"slug","t":"d","k":"casa-do-guerreiro","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"projetos","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(pt)","h":262192,"c":"$Q2"}]]
+0:{"b":"10ca3ed279be5b5505fe84219003f78c9b536ace","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
