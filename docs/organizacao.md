@@ -66,12 +66,12 @@ Há fotos da diretoria em `legado/site-wordpress/imagens/` (arquivos `2024_11_di
 |---|---|
 | Mẽbêngôkre | autodenominação do povo |
 | Ngàb | Casa do Guerreiro, no centro da aldeia: reuniões, decisões, festas e rituais |
-| Kukradjà | cultura, modo de vida ("viver com a floresta, junto à floresta e para a floresta", PGTA Xikrin) |
+| Kukradjá | cultura, modo de vida ("viver com a floresta, junto à floresta e para a floresta", PGTA Xikrin) |
 | Kubengêt | anciões |
 | Kuben | não indígena, homem branco |
 | Menire | mulheres (artesanato das menire) |
 
-> A grafia aparece com variações no site atual (Kukradjá / kukradjà). Confirmar a forma correta com a Berê.
+> Grafia confirmada em 26/10/2026: **Kukradjá** (com acento agudo). O site antigo e as primeiras versões do site novo variavam entre Kukradjá e Kukradjà.
 
 ## Fundação (ata da assembleia de 23/10/2018)
 

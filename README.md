@@ -38,9 +38,9 @@ Site novo de **berexikrin.org.br**, feito pela Ousadia Marketing em Next.js 16, 
 | `scripts/` | Scripts de apoio: exportação do WordPress antigo e geração dos logos |
 | `legado/site-wordpress/` | Cópia dos textos e das imagens do site atual em WordPress |
 
-## Situação em 13/10/2026
+## Situação em 26/10/2026
 
-Mapa do site e design system aprovados. Site em Next.js construído (home e todas as páginas do menu), ainda não publicado. Páginas que dependem de material da Berê mostram um aviso de "em construção".
+Site no ar em berexikrin.org.br, em português e inglês (`/en/`). Última publicação: 26/10/2026 (manual da marca, seção em Sobre e Next.js 16.4.3). Páginas que dependem de material da Berê (aldeias, Transparência, rascunhos de Cultura) ainda mostram aviso de "em construção" ou de revisão. Pendências em `docs/decisoes-e-pendencias.md`.
 
 ## Logo
 

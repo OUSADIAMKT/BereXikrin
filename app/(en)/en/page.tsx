@@ -133,7 +133,7 @@ export default function HomeEn() {
           <div>
             <span className="eyebrow">Culture</span>
             <h2 id="t-cultura" className="titulo-md" style={{ margin: "1rem 0 1.25rem" }}>
-              <span lang="txu">Kukradjà</span>, the Xikrin way of life
+              <span lang="txu">Kukradjá</span>, the Xikrin way of life
             </h2>
             <p className="lead" style={{ marginBottom: "1.75rem" }}>
               Living with the forest, together with the forest and for the forest.

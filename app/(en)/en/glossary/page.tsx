@@ -3,7 +3,7 @@ import { metaPagina } from "@/lib/meta";
 
 export const metadata = metaPagina({
   titulo: "Mẽbêngôkre glossary",
-  descricao: "Mẽbêngôkre terms and acronyms used on the Berê Xikrin Indigenous Association website: kukradjà, Kubengêt, menire, Ngàb and more.",
+  descricao: "Mẽbêngôkre terms and acronyms used on the Berê Xikrin Indigenous Association website: kukradjá, Kubengêt, menire, Ngàb and more.",
   caminho: "/en/glossary/",
   foto: "/img/capas/ngab.webp",
 });
@@ -11,7 +11,7 @@ export const metadata = metaPagina({
 /** lang="txu": ISO 639-3 code for Kayapó/Mẽbêngôkre. Spellings follow the cited sources. */
 const TERMOS: [termo: string, significado: string, fonte: string, mbg: boolean][] = [
   ["Mẽbêngôkre", "The people’s own name: “people of the water hole”. Also the name of their language, the same spoken by the Kayapó.", "Xikrin Life Plan", true],
-  ["Kukradjà", "The Xikrin way of being and living: living with the forest, together with the forest and for the forest.", "Xikrin PGTA", true],
+  ["Kukradjá", "The Xikrin way of being and living: living with the forest, together with the forest and for the forest.", "Xikrin PGTA", true],
   ["Kubengêt", "The elders, “those who truly know”. The council of elders and chiefs is the highest collective decision-making body.", "Xikrin Life Plan", true],
   ["Menire", "Xikrin women.", "Annex 1 of the Restaura Amazônia project", true],
   ["Meprire", "Childhood. “Since meprire”: since early childhood.", "Annex 1 of the Restaura Amazônia project", true],

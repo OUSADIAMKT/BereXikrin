@@ -22,7 +22,7 @@ Submenu **Projetos ▾**
 3. **Números:** 16 aldeias · 387 pessoas · 111 famílias. (Os 300 ha do Restaura Amazônia foram retirados a pedido do cliente em 13/10/2026.)
 4. **Quem somos:** Mẽbêngôkre, "gente da água grande", com foto.
 5. **Projetos em destaque:** 3 cards (Restaura Amazônia, Casa do Guerreiro, Monitoramento do Pescado).
-6. **Faixa da Cultura (Kukradjà)** com imagem de fundo, levando para /cultura.
+6. **Faixa da Cultura (Kukradjá)** com imagem de fundo, levando para /cultura.
 7. **Últimas notícias:** 3 cards.
 8. **Parceiros:** faixa de logos.
 9. **Chamada para apoiar** e assinatura da newsletter.

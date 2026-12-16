@@ -7,7 +7,7 @@ import { metaPagina } from "@/lib/meta";
 
 export const metadata = metaPagina({
   titulo: "Cultura",
-  descricao: "Kukradjà, o modo de ser e de viver Mẽbêngôkre-Xikrin: a Ngàb, os rituais, as menire e o grafismo, os Kubengêt.",
+  descricao: "Kukradjá, o modo de ser e de viver Mẽbêngôkre-Xikrin: a Ngàb, os rituais, as menire e o grafismo, os Kubengêt.",
   caminho: "/cultura/",
   foto: "/img/capas/pintura-corporal.webp",
 });
@@ -21,7 +21,7 @@ export default function Cultura() {
     <>
       <PaginaHero
         rotulo="Cultura"
-        titulo={<>Kukradjà, o <span className="destaque">modo de viver</span> Xikrin</>}
+        titulo={<>Kukradjá, o <span className="destaque">modo de viver</span> Xikrin</>}
         lead="Viver com a floresta, junto à floresta e para a floresta."
         foto="/img/capas/pintura-corporal.webp"
         trilha={[{ rotulo: "Cultura", href: "/cultura/" }]}
@@ -29,8 +29,8 @@ export default function Cultura() {
       <section className="secao">
         <div className="container" style={{ display: "grid", gap: "3rem" }}>
           <p className="lead prosa">
-            O kukradjà é o modo de ser e de viver Xikrin. Nas palavras do PGTA do povo: “nossas ideias sobre o mundo,
-            nossos atos, nossa sociedade, nossa organização política, nossa saúde, tudo faz parte do kukradjà e a floresta
+            O kukradjá é o modo de ser e de viver Xikrin. Nas palavras do PGTA do povo: “nossas ideias sobre o mundo,
+            nossos atos, nossa sociedade, nossa organização política, nossa saúde, tudo faz parte do kukradjá e a floresta
             faz parte disso tudo também”.
           </p>
           <div className="temas">

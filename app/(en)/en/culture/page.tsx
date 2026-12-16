@@ -6,7 +6,7 @@ import { metaPagina } from "@/lib/meta";
 
 export const metadata = metaPagina({
   titulo: "Culture",
-  descricao: "Kukradjà, the Mẽbêngôkre-Xikrin way of being and living: the Ngàb, rituals, the menire and their graphic patterns, the Kubengêt.",
+  descricao: "Kukradjá, the Mẽbêngôkre-Xikrin way of being and living: the Ngàb, rituals, the menire and their graphic patterns, the Kubengêt.",
   caminho: "/en/culture/",
   foto: "/img/capas/pintura-corporal.webp",
 });
@@ -48,7 +48,7 @@ export default function CultureEn() {
       <PaginaHero
         lang="en"
         rotulo="Culture"
-        titulo={<><span lang="txu">Kukradjà</span>, the Xikrin <span className="destaque">way of life</span></>}
+        titulo={<><span lang="txu">Kukradjá</span>, the Xikrin <span className="destaque">way of life</span></>}
         lead="Living with the forest, together with the forest and for the forest."
         foto="/img/capas/pintura-corporal.webp"
         trilha={[{ rotulo: "Culture", href: "/en/culture/" }]}
@@ -56,9 +56,9 @@ export default function CultureEn() {
       <section className="secao">
         <div className="container" style={{ display: "grid", gap: "3rem" }}>
           <p className="lead prosa">
-            <span lang="txu">Kukradjà</span> is the Xikrin way of being and living. In the words of the people’s PGTA: “our
+            <span lang="txu">Kukradjá</span> is the Xikrin way of being and living. In the words of the people’s PGTA: “our
             ideas about the world, our actions, our society, our political organization, our health, everything is part of
-            kukradjà, and the forest is part of all of it too”.
+            kukradjá, and the forest is part of all of it too”.
           </p>
           <div className="temas">
             {TEMAS.map((t) => (

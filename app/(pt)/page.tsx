@@ -133,7 +133,7 @@ export default function Home() {
           <div>
             <span className="eyebrow">Cultura</span>
             <h2 id="t-cultura" className="titulo-md" style={{ margin: "1rem 0 1.25rem" }}>
-              Kukradjà, o modo de viver Xikrin
+              Kukradjá, o modo de viver Xikrin
             </h2>
             <p className="lead" style={{ marginBottom: "1.75rem" }}>
               Viver com a floresta, junto à floresta e para a floresta.

@@ -3,7 +3,7 @@ import { metaPagina } from "@/lib/meta";
 
 export const metadata = metaPagina({
   titulo: "Glossário Mẽbêngôkre",
-  descricao: "Termos em Mẽbêngôkre e siglas usados no site da Associação Indígena Berê Xikrin: kukradjà, Kubengêt, menire, Ngàb e outros.",
+  descricao: "Termos em Mẽbêngôkre e siglas usados no site da Associação Indígena Berê Xikrin: kukradjá, Kubengêt, menire, Ngàb e outros.",
   caminho: "/glossario/",
   foto: "/img/capas/ngab.webp",
 });
@@ -12,7 +12,7 @@ export const metadata = metaPagina({
  * Glossário do Panorama da Coordenação (25/09/2026). Grafias em padronização com Kroire Xikrin. */
 const TERMOS: [termo: string, significado: string, fonte: string][] = [
   ["Mẽbêngôkre", "Autodenominação do povo: “povo do buraco d’água”. Também o nome da língua, a mesma dos Kayapó.", "Plano de Vida Xikrin"],
-  ["Kukradjà", "Modo de ser e de viver Xikrin: viver com a floresta, junto à floresta e para a floresta.", "PGTA Xikrin"],
+  ["Kukradjá", "Modo de ser e de viver Xikrin: viver com a floresta, junto à floresta e para a floresta.", "PGTA Xikrin"],
   ["Kubengêt", "Os anciãos, “aqueles que sabem de verdade”. O conselho de anciãos e caciques é a instância máxima de decisão coletiva.", "Plano de Vida Xikrin"],
   ["Menire", "As mulheres Xikrin.", "Anexo 1 do projeto Restaura Amazônia"],
   ["Meprire", "A infância. “Desde meprire”: desde pequenas.", "Anexo 1 do projeto Restaura Amazônia"],

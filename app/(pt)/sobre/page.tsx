@@ -36,7 +36,7 @@ export default function Sobre() {
               nela.
             </p>
             <p>
-              O <strong>kukradjà</strong> é o modo de ser e de viver Xikrin: “viver com a floresta, junto à floresta e para
+              O <strong>kukradjá</strong> é o modo de ser e de viver Xikrin: “viver com a floresta, junto à floresta e para
               a floresta”, como diz o Plano de Gestão Territorial e Ambiental do povo. É algo vivido hoje, não uma herança
               do passado a ser guardada.
             </p>

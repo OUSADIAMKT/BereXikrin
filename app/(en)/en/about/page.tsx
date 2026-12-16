@@ -37,7 +37,7 @@ export default function AboutEn() {
               language is Mẽbêngôkre, the same spoken by the Kayapó, and much of the community communicates mainly in it.
             </p>
             <p>
-              <strong lang="txu">Kukradjà</strong> is the Xikrin way of being and living: “living with the forest, together
+              <strong lang="txu">Kukradjá</strong> is the Xikrin way of being and living: “living with the forest, together
               with the forest and for the forest”, as the people’s Territorial and Environmental Management Plan puts it. It
               is something lived today, not a heritage of the past to be kept.
             </p>
