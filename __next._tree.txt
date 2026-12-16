@@ -10,4 +10,4 @@
 :HL["/img/aldeia-circular-por-do-sol.webp","image",{"imageSrcSet":"/img/aldeia-circular-por-do-sol-640w.webp 640w, /img/aldeia-circular-por-do-sol-960w.webp 960w, /img/aldeia-circular-por-do-sol-1280w.webp 1280w, /img/aldeia-circular-por-do-sol.webp 1920w","imageSizes":"100vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(pt)","h":48,"c":"$Q2"}]]
-0:{"b":"8d6a6114c7f3d3e117c72f8f44063660629d99e8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7fa784c9773a664a898e581cd7a69317a909b839","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
