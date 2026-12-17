@@ -2,7 +2,7 @@ import { FormEscuta } from "@/components/FormEscuta";
 import { PaginaHero } from "@/components/PaginaHero";
 import { textosEscuta } from "@/lib/escuta";
 import type { Idioma } from "@/lib/rotas";
-import { APOIO, SITE } from "@/lib/site";
+import { APOIO, ESCUTA_EMAIL } from "@/lib/site";
 
 const TELEFONES = [
   { numero: "190", pt: "Polícia", en: "Police" },
@@ -87,7 +87,7 @@ export function PaginaEscuta({ lang = "pt" }: { lang?: Idioma }) {
             <div>
               <dt>{t.outrosCanais.email}</dt>
               <dd>
-                <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+                <a href={`mailto:${ESCUTA_EMAIL}`}>{ESCUTA_EMAIL}</a>
               </dd>
             </div>
             <div>

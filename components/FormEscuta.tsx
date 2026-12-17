@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { enviarEscuta, TIPOS, textosEscuta, type Resultado, type Tipo } from "@/lib/escuta";
 import type { Idioma } from "@/lib/rotas";
-import { APOIO, PROJETOS, SITE } from "@/lib/site";
+import { APOIO, ESCUTA_EMAIL, PROJETOS } from "@/lib/site";
 import { projetosEn } from "@/lib/site-en";
 
 type Estado = "preenchendo" | "enviando" | "enviado" | Exclude<Resultado, "enviado">;
@@ -156,7 +156,7 @@ export function FormEscuta({ lang = "pt" }: { lang?: Idioma }) {
 
       {aviso && (
         <p className="escuta-form__aviso" role="alert">
-          {aviso} <a href={`mailto:${SITE.email}`}>{SITE.email}</a> {t.ou}{" "}
+          {aviso} <a href={`mailto:${ESCUTA_EMAIL}`}>{ESCUTA_EMAIL}</a> {t.ou}{" "}
           <a href={APOIO.whatsappLink} target="_blank" rel="noopener">
             {APOIO.whatsapp}
           </a>

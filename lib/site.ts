@@ -290,6 +290,9 @@ export const CREDITO_FOTO = "Foto: Ousadia Marketing para a Associação Berê X
  */
 export const ESCUTA_ENDPOINT = "";
 
+/** Caixa que recebe as mensagens da Escuta (precisa existir no domínio) e aparece como alternativa na página. */
+export const ESCUTA_EMAIL = "escuta@berexikrin.org.br";
+
 /**
  * URL do Web App do Google Apps Script que grava as inscrições da newsletter
  * numa planilha da Associação (código e passo a passo em

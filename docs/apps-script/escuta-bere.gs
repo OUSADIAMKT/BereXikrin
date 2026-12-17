@@ -21,7 +21,8 @@
  * 5. Copie a URL do App da Web (termina em /exec) e abra no navegador.
  *    Deve aparecer "Escuta Berê online".
  * 6. Mande a URL para a Ousadia, que coloca em ESCUTA_ENDPOINT (lib/site.ts).
- * 7. Mude EMAIL_AVISO abaixo para o e-mail de quem vai ler as mensagens.
+ * 7. Confira EMAIL_AVISO abaixo (escuta@berexikrin.org.br). Essa caixa precisa
+ *    existir na Hostinger (ou ser um encaminhamento para quem vai ler).
  *
  * Se mudar este código depois: Implantar > Gerenciar implantações > lápis >
  * Versão: "Nova versão". Sem isso a URL continua rodando o código antigo.
@@ -35,7 +36,7 @@
  */
 
 // E-mail que recebe cada mensagem. Se vazio, as mensagens só ficam na planilha.
-var EMAIL_AVISO = "xikrinbere@gmail.com";
+var EMAIL_AVISO = "escuta@berexikrin.org.br";
 
 // Máximos por hora. Passou disso, o site mostra erro e indica e-mail e WhatsApp.
 var MENSAGENS_POR_HORA = 60;
