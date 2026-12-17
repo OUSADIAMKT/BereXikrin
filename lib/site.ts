@@ -288,7 +288,8 @@ export const CREDITO_FOTO = "Foto: Ousadia Marketing para a Associação Berê X
  * Termina em `/exec`. Vazia = o formulário avisa que ainda não está ligado e indica
  * e-mail e WhatsApp, sem fingir envio.
  */
-export const ESCUTA_ENDPOINT = "";
+export const ESCUTA_ENDPOINT =
+  "https://script.google.com/macros/s/AKfycbzDDkg6LzgNejt7oL0sA8JEYpP-5mrngLdRFsX82suCxbzVdnyBcFGDcmqle5KRG9dZ/exec";
 
 /** Caixa que recebe as mensagens da Escuta (precisa existir no domínio) e aparece como alternativa na página. */
 export const ESCUTA_EMAIL = "escuta@berexikrin.org.br";
