@@ -89,6 +89,11 @@ Modelo de página de projeto: foto de abertura, ficha (quem, o quê, quando, fin
 
 ### 11. Política de Privacidade `/privacidade`
 
+### 12. Escuta `/escuta` (EN: `/en/listening`)
+- Canal de ouvidoria: dúvidas, sugestões, elogios, reclamações e denúncias, com formulário anônimo por padrão (resposta opcional).
+- Faixa com 190, 180 e 100 para risco imediato, e outros canais (e-mail, WhatsApp, sede).
+- Fica no rodapé e na página Contato, não no menu principal. Adicionada em 16/12/2026.
+
 ## Rodapé
 Logo, missão resumida, menu, contato, Instagram · TikTok · YouTube · LinkedIn, newsletter e parceiros.
 

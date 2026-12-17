@@ -25,6 +25,7 @@ export const PARES: [pt: string, en: string][] = [
   ["/conteudos/", "/en/news/"],
   ["/transparencia/", "/en/transparency/"],
   ["/apoie/", "/en/support/"],
+  ["/escuta/", "/en/listening/"],
   ["/contato/", "/en/contact/"],
   ["/privacidade/", "/en/privacy/"],
   ["/glossario/", "/en/glossary/"],

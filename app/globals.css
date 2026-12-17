@@ -325,3 +325,40 @@ main { flex: 1; }
 .manual-nunca span { color: var(--urucum); font-weight: 700; }
 .manual-chamada { background: var(--branco); border: 1px solid var(--palha-escura); border-radius: var(--raio-lg); padding: clamp(1.5rem, 1rem + 3vw, 3rem); display: grid; place-items: center; }
 .manual-chamada img { width: min(100%, 420px); height: auto; }
+
+/* ===== Escuta (ouvidoria): texto de um lado, formulário do outro ===== */
+.escuta { display: grid; gap: var(--espaco-8); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 960px) { .escuta { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 4vw, 4rem); } }
+.escuta__texto h2:not(:first-child) { margin-top: var(--espaco-8); }
+.escuta__texto .lista-grafismo { margin-top: 1rem; }
+
+.escuta-form { background: var(--branco); border: 1px solid var(--palha-escura); border-radius: var(--raio-lg); padding: clamp(1.25rem, 1rem + 2vw, 2.25rem); display: grid; gap: 1.1rem; box-shadow: var(--sombra-card); }
+.escuta-form__intro { color: var(--cor-texto-suave); margin-top: -0.5rem; }
+.escuta-form--ok { gap: 0.75rem; border-left: 6px solid var(--floresta); justify-items: start; }
+.escuta-form .campo { display: grid; gap: 0.4rem; border: 0; padding: 0; min-width: 0; }
+.escuta-form .campo > label, .escuta-form legend { font-weight: 700; font-size: var(--texto-sm); padding: 0; }
+.escuta-form .campo small { color: var(--cor-texto-suave); font-size: var(--texto-xs); }
+.escuta-form input[type="text"], .escuta-form select, .escuta-form textarea {
+  width: 100%; font: inherit; color: var(--cor-texto); background: var(--palha);
+  border: 2px solid var(--palha-escura); border-radius: var(--raio-md); padding: 0.75rem 0.9rem; min-height: 48px;
+}
+.escuta-form textarea { resize: vertical; min-height: 9rem; line-height: 1.5; }
+.escuta-form input:focus-visible, .escuta-form select:focus-visible, .escuta-form textarea:focus-visible,
+.escuta-form input[type="radio"]:focus-visible, .escuta-form input[type="checkbox"]:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.escuta-form .campo--opcoes { gap: 0.6rem; }
+.escuta-form .campo--opcoes label { display: flex; gap: 0.6rem; align-items: center; cursor: pointer; font-weight: 500; min-height: 44px; }
+.escuta-form input[type="radio"], .escuta-form input[type="checkbox"] { width: 20px; height: 20px; flex: none; accent-color: var(--urucum); }
+.escuta-form__contato { display: grid; gap: 1.1rem; padding: 1rem 1.1rem; background: var(--palha); border-radius: var(--raio-md); border-left: 4px solid var(--pequi); }
+.escuta-form__aceite { display: flex; gap: 0.6rem; align-items: flex-start; font-size: var(--texto-sm); cursor: pointer; }
+.escuta-form__aceite input { margin-top: 0.15rem; }
+.escuta-form__lgpd { font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.escuta-form__lgpd a, .escuta-form__aviso a { color: var(--urucum); text-underline-offset: 3px; }
+.escuta-form .btn { justify-self: start; padding-inline: 2rem; }
+.escuta-form .btn[disabled] { opacity: 0.6; cursor: progress; transform: none; }
+.escuta-form__aviso { font-weight: 600; background: var(--palha); border-left: 6px solid var(--arara); padding: 0.75rem 1rem; border-radius: 0 var(--raio-md) var(--raio-md) 0; }
+
+.escuta-risco { display: grid; gap: var(--espaco-6); }
+.escuta-risco .lead { max-width: var(--largura-texto); margin-top: 0.75rem; }
+.escuta-risco__telefones { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.escuta-risco__telefones .btn { gap: 0.6rem; }
+.escuta-risco__telefones strong { font-size: var(--texto-lg); }

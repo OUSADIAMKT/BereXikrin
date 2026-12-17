@@ -284,6 +284,13 @@ export const REGISTRO = "Registrada no Cartório do Único Ofício da Comarca de
 export const CREDITO_FOTO = "Foto: Ousadia Marketing para a Associação Berê Xikrin";
 
 /**
+ * URL do Web App do Apps Script da página Escuta (docs/apps-script/escuta-bere.gs).
+ * Termina em `/exec`. Vazia = o formulário avisa que ainda não está ligado e indica
+ * e-mail e WhatsApp, sem fingir envio.
+ */
+export const ESCUTA_ENDPOINT = "";
+
+/**
  * URL do Web App do Google Apps Script que grava as inscrições da newsletter
  * numa planilha da Associação (código e passo a passo em
  * docs/apps-script/newsletter-bere.gs). Termina em `/exec`.

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PaginaHero } from "@/components/PaginaHero";
 import { metaPagina } from "@/lib/meta";
 import { REDES, SITE } from "@/lib/site";
@@ -60,6 +61,10 @@ export default function ContactEn() {
               </dd>
             </div>
           </dl>
+          <p className="aviso" style={{ marginTop: "2rem" }}>
+            Want to make a suggestion, compliment, complaint or report, without giving your name? Use the{" "}
+            <Link href="/en/listening/">Listening</Link> channel.
+          </p>
         </div>
       </section>
     </>

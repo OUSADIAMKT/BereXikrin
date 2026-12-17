@@ -33,6 +33,20 @@ export default function Privacidade() {
             <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
           </p>
 
+          <h2 className="titulo-sm">Escuta (dúvidas, sugestões, elogios, reclamações e denúncias)</h2>
+          <p>
+            No formulário da página Escuta, pedimos o <strong>tipo</strong> e o texto da <strong>mensagem</strong>.
+            Projeto, aldeia ou cidade são opcionais. Você pode enviar sem se identificar: o formulário não pede nome nem
+            contato, e a planilha não registra seu endereço de rede. O site não usa cookies. Só pedimos <strong>nome</strong> (opcional) e{" "}
+            <strong>e-mail ou telefone</strong> se você escolher receber resposta, com a sua concordância.
+          </p>
+          <p>
+            As mensagens ficam numa planilha de acesso restrito da Associação e chegam também ao e-mail dela. Servem só
+            para apurar e responder o que foi relatado. Não vendemos nem compartilhamos com terceiros, exceto quando a lei
+            exigir ou para encaminhar o caso a uma autoridade competente. Cuidado: o texto da mensagem pode revelar quem
+            você é, então evite detalhes que o identifiquem se quiser ficar anônimo.
+          </p>
+
           <h2 className="titulo-sm">E-mail</h2>
           <p>Se você nos escrever por e-mail, usaremos seu endereço e sua mensagem apenas para responder.</p>
 
@@ -43,7 +57,7 @@ export default function Privacidade() {
           </p>
           <p>
             Quando o site passar a ter doação online ou loja, esta política será atualizada antes. Última atualização:
-            14 de outubro de 2026.
+            16 de dezembro de 2026.
           </p>
         </div>
       </section>

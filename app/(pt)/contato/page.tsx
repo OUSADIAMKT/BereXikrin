@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PaginaHero } from "@/components/PaginaHero";
 import { REDES, SITE } from "@/lib/site";
 import { metaPagina } from "@/lib/meta";
@@ -50,6 +51,10 @@ export default function Contato() {
               </dd>
             </div>
           </dl>
+          <p className="aviso" style={{ marginTop: "2rem" }}>
+            Quer fazer uma sugestão, um elogio, uma reclamação ou uma denúncia, sem precisar se identificar? Use o canal de{" "}
+            <Link href="/escuta/">Escuta</Link>.
+          </p>
         </div>
       </section>
     </>

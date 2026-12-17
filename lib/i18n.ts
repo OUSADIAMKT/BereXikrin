@@ -17,6 +17,7 @@ export const UI = {
     linksApoio: [
       { rotulo: "Apoie", href: "/apoie/" },
       { rotulo: "Contato", href: "/contato/" },
+      { rotulo: "Escuta", href: "/escuta/" },
       { rotulo: "Política de privacidade", href: "/privacidade/" },
       { rotulo: "Glossário Mẽbêngôkre", href: "/glossario/" },
       { rotulo: "Manual da marca", href: "/manual-da-marca/" },
@@ -62,6 +63,7 @@ export const UI = {
     linksApoio: [
       { rotulo: "Support", href: "/en/support/" },
       { rotulo: "Contact", href: "/en/contact/" },
+      { rotulo: "Listening", href: "/en/listening/" },
       { rotulo: "Privacy policy", href: "/en/privacy/" },
       { rotulo: "Mẽbêngôkre glossary", href: "/en/glossary/" },
       { rotulo: "Brand guidelines", href: "/en/brand-guidelines/" },
