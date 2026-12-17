@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/0hog5i1755enj.css","style"]
+:HL["/_next/static/chunks/1e0v8-2bm22o7.css","style"]
 :HL["/marca/bere-xikrin-horizontal-600.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"10ca3ed279be5b5505fe84219003f78c9b536ace","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7467e9a7c69b7c76bd86cc4770c143db0d5c448d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

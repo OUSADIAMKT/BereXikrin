@@ -91,6 +91,16 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://berexikrin.org.br/en/support/" />
 </url>
 <url>
+<loc>https://berexikrin.org.br/escuta/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://berexikrin.org.br/escuta/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://berexikrin.org.br/en/listening/" />
+</url>
+<url>
+<loc>https://berexikrin.org.br/en/listening/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://berexikrin.org.br/escuta/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://berexikrin.org.br/en/listening/" />
+</url>
+<url>
 <loc>https://berexikrin.org.br/contato/</loc>
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://berexikrin.org.br/contato/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://berexikrin.org.br/en/contact/" />

@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0hog5i1755enj.css","style"]
+:HL["/_next/static/chunks/1e0v8-2bm22o7.css","style"]
 :HL["/_next/static/media/056b57ca797dfa24-s.p.42u1-lj4buy61.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/6bf0d8dd0c866b9f-s.p.10uaeld2xxvpt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/77d9a04c69f7b11b-s.p.1uklb5el4zgvl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -11,4 +11,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"manual-da-marca","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(pt)","h":48,"c":"$Q2"}]]
-0:{"b":"10ca3ed279be5b5505fe84219003f78c9b536ace","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7467e9a7c69b7c76bd86cc4770c143db0d5c448d","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
